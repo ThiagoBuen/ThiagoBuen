@@ -48,7 +48,7 @@ I'm Thiago, a Software Developer, Telecommunications' MSc, and other things...
 
 #### I appreciate the time you spent seeing this silly profile... Please feel free to contact me. 
 
-#### Goodbye Stranger! 	:facepunch:
+#### Goodbye Stranger! 	👊
 
 #### Hope to see you again.
 
